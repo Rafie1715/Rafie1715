@@ -34,19 +34,19 @@ I enjoy building Android and web applications, exploring how artificial intellig
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=kotlin,java,js,python,php,html,css" alt="Kotlin, Java, JavaScript, Python, PHP, HTML, and CSS" />
+  <img src="https://skillicons.dev/icons?i=kotlin,java,js,python,php,cs,ts" alt="Kotlin, Java, JavaScript, Python, PHP, C#, and TypeScript" />
 </p>
 
-**Mobile & Web Development**
+**Mobile & Full-Stack Web Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,react,vite,tailwind" alt="Android Studio, React, Vite, and Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=androidstudio,react,vite,tailwind,angular,bootstrap,net,nodejs,expressjs" alt="Android Studio, React, Vite, Tailwind CSS, Angular, Bootstrap, Nodejs, Expressjs, and .NET" />
 </p>
 
 **Databases, Cloud & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=firebase,mysql,postgres,git,github,vscode" alt="Firebase, MySQL, PostgreSQL, Git, GitHub, and VS Code" />
+  <img src="https://skillicons.dev/icons?i=firebase,mysql,postgres,git,github,vscode,visualstudio" alt="Firebase, MySQL, PostgreSQL, Git, GitHub, and VS Code" />
 </p>
 
 ---
