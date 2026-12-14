@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 20" width="900" height="20" role="img" aria-label="Animated RGB neon divider">
+  <defs>
+    <linearGradient id="divBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090d16" stop-opacity="0" />
+      <stop offset="20%" stop-color="#00f5ff" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.7" />
+      <stop offset="80%" stop-color="#ff007f" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0" />
+      <stop offset="35%" stop-color="#00f5ff" stop-opacity="1" />
+      <stop offset="50%" stop-color="#ff007f" stop-opacity="1" />
+      <stop offset="65%" stop-color="#00ff88" stop-opacity="1" />
+      <stop offset="100%" stop-color="#00ff88" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="divGlow" x="-10%" y="-200%" width="120%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Line -->
+  <rect x="0" y="9" width="900" height="2" rx="1" fill="url(#divBase)" />
+
+  <!-- Travelling RGB Energy Pulse -->
+  <rect x="-220" y="8" width="220" height="4" rx="2" fill="url(#pulseBeam)" filter="url(#divGlow)">
+    <animate attributeName="x" from="-220" to="900" dur="3.2s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Center Diamond Node -->
+  <polygon points="450,4 456,10 450,16 444,10" fill="#00f5ff" filter="url(#divGlow)">
+    <animate attributeName="fill" values="#00f5ff;#a855f7;#ff007f;#00ff88;#00f5ff" dur="4.5s" repeatCount="indefinite" />
+  </polygon>
+</svg>
